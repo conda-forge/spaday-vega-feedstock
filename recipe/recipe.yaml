@@ -1,5 +1,5 @@
 context:
-  version: "0.2.1"
+  version: "0.2.2"
 
 package:
   name: spaday-vega
@@ -7,7 +7,7 @@ package:
 
 source:
   url: https://pypi.org/packages/source/s/spaday-vega/spaday_vega-${{ version }}.tar.gz
-  sha256: 27520e79f63ddcfc10d57a8b21e96e3c7920a1dafc32d2211a51b948371e72cb
+  sha256: b2b3f8ee0f367cc352a7a0e58c140a9947d926f47cfdd2f12d8582a8afe9ed5e
 
 build:
   number: 0
